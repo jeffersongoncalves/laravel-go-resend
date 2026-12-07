@@ -2,6 +2,10 @@
 
 # Laravel Go Resend
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-resend?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-resend/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-resend/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-resend/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-resend?style=flat-square)](LICENSE.md)
+
 [Resend](https://resend.com/docs/api-reference/introduction) API client for [Laravel for Go](https://go.laravel.com): emails and batch sends, domains, API keys, audiences and contacts, segments, broadcasts, templates and webhooks.
 
 Go port of [jeffersongoncalves/laravel-resend](https://github.com/jeffersongoncalves/laravel-resend).
